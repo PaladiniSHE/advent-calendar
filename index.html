@@ -3,18 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Новогодний Адвент</title>
+    <title>🎄 Новогодний Адвент</title>
     <link rel="stylesheet" href="style.css">
     <script src="https://telegram.org/js/telegram-web-app.js"></script>
 </head>
 <body>
+    <!-- Анимированный фон со снежинками -->
+    <div class="snow-container" id="snow-container"></div>
+    
     <div class="container">
-        <h1>🎄 Адвент Календарь 🎄</h1>
-        <p class="subtitle">Открывай задания каждый день!</p>
-        
-        <div class="grid" id="calendar-grid">
+        <div class="header">
+            <h1 class="title">🎄 Адвент Календарь 🎄</h1>
+            <p class="subtitle">Открывай задания каждый день!</p>
+            
+            <!-- Прогресс-бар -->
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <div class="progress-text" id="progress-text">0 / 10</div>
             </div>
+        </div>
+        
+        <div class="grid" id="calendar-grid"></div>
     </div>
+    
+    <!-- Конфетти -->
+    <canvas id="confetti-canvas"></canvas>
+    
     <script src="script.js"></script>
 </body>
 </html>
